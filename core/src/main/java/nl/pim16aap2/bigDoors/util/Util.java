@@ -613,6 +613,7 @@ public final class Util
         if (xmat.equals(XMaterial.STRIPPED_ACACIA_LOG) || xmat.equals(XMaterial.STRIPPED_BIRCH_LOG) ||
             xmat.equals(XMaterial.STRIPPED_SPRUCE_LOG) || xmat.equals(XMaterial.STRIPPED_DARK_OAK_LOG) ||
             xmat.equals(XMaterial.STRIPPED_JUNGLE_LOG) || xmat.equals(XMaterial.STRIPPED_OAK_LOG) ||
+            xmat.equals(XMaterial.CALCITE_PILLAR) ||
             mat.name().endsWith("CHAIN"))
             return 6;
         if (xmat.equals(XMaterial.END_ROD))
