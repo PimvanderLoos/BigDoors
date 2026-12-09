@@ -166,6 +166,13 @@ public enum ResourcePackDetails
         "https://www.dropbox.com/scl/fi/nsl9xqz4unlzcher30olt/BigDoorsResourcePack-Format88-plus.zip?rlkey=zzqrw6edctqksfi4pahbrr9yp&st=c6pxt116&dl=1",
         "b794bd96cd5870adceb06433d1370e4e19f3ddeb",
         Semver.of(26, 3, 0),
+        Semver.of(26, 3, Integer.MAX_VALUE)
+    ),
+
+    FORMAT_104(
+        "https://raw.githubusercontent.com/PimvanderLoos/BigDoors/63cfee7f3bf00817ec35eab8297f1b81366fc278/resource_pack/BigDoorsResourcePack-Format104.zip",
+        "300ad90044a296ef7f093628e3a60b58af997ed9",
+        Semver.of(26, 4, 0),
         Semver.of(99, 99, 99)
     ),
 
