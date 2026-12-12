@@ -48,7 +48,7 @@
         <dependency.maven-source.version>3.4.0</dependency.maven-source.version>
         <dependency.maven-surefire.version>3.5.4</dependency.maven-surefire.version>
 
-        <dependency.xseries.version>772015abcb</dependency.xseries.version>
+        <dependency.xseries.version>6aa06288e0</dependency.xseries.version>
         <dependency.xseries.groupid>com.github.PimvanderLoos</dependency.xseries.groupid>
     </properties>
 
@@ -61,7 +61,7 @@
         <!-- Spigot -->
         <repository>
             <id>spigot-repo</id>
-            <url>https://hub.spigotmc.org/nexus/content/repositories/snapshots/</url>
+            <url>https://hub.spigotmc.org/nexus/repository/snapshots/</url>
         </repository>
     </repositories>
 

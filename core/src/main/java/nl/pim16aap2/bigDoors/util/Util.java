@@ -613,6 +613,7 @@ public final class Util
         if (xmat.equals(XMaterial.STRIPPED_ACACIA_LOG) || xmat.equals(XMaterial.STRIPPED_BIRCH_LOG) ||
             xmat.equals(XMaterial.STRIPPED_SPRUCE_LOG) || xmat.equals(XMaterial.STRIPPED_DARK_OAK_LOG) ||
             xmat.equals(XMaterial.STRIPPED_JUNGLE_LOG) || xmat.equals(XMaterial.STRIPPED_OAK_LOG) ||
+            xmat.equals(XMaterial.CALCITE_PILLAR) ||
             mat.name().endsWith("CHAIN"))
             return 6;
         if (xmat.equals(XMaterial.END_ROD))
@@ -625,7 +626,7 @@ public final class Util
             xmat.equals(XMaterial.COMPARATOR) || xmat.equals(XMaterial.LADDER) ||
             xmat.equals(XMaterial.LEVER) || xmat.equals(XMaterial.BIG_DRIPLEAF) ||
             xmat.equals(XMaterial.BIG_DRIPLEAF_STEM) || xmat.equals(XMaterial.SMALL_DRIPLEAF) ||
-            xmat.equals(XMaterial.SCULK_VEIN))
+            xmat.equals(XMaterial.SCULK_VEIN) || xmat.equals(XMaterial.ICE_CRYSTAL))
             return 8;
         return 0;
     }
