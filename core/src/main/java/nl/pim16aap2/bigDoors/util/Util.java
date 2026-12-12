@@ -626,7 +626,7 @@ public final class Util
             xmat.equals(XMaterial.COMPARATOR) || xmat.equals(XMaterial.LADDER) ||
             xmat.equals(XMaterial.LEVER) || xmat.equals(XMaterial.BIG_DRIPLEAF) ||
             xmat.equals(XMaterial.BIG_DRIPLEAF_STEM) || xmat.equals(XMaterial.SMALL_DRIPLEAF) ||
-            xmat.equals(XMaterial.SCULK_VEIN))
+            xmat.equals(XMaterial.SCULK_VEIN) || xmat.equals(XMaterial.ICE_CRYSTAL))
             return 8;
         return 0;
     }
