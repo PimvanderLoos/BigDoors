@@ -517,9 +517,9 @@ final class ReflectionRepository
 
         methodApplyResourceKeyToBlockInfo = findMethod()
             .inClass(classBlockBaseInfo)
-            .withReturnType(classBlockBaseInfo)
+            .withName("setId")
             .withParameters(classResourceKey)
-            .addModifiers(Modifier.PUBLIC)
+            .withModifiers(Modifier.PUBLIC)
             .get();
 
         fieldEntityTypeFallingBlock = ReflectionASMAnalyzers.getEntityTypeFallingBlock(classEntityTypes,

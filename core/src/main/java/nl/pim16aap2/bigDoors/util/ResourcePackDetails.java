@@ -155,17 +155,10 @@ public enum ResourcePackDetails
         Semver.of(26, 1, 2)
     ),
 
-    FORMAT_88(
-        "https://www.dropbox.com/scl/fi/2ucdkpbyhhdr8wzomwnky/BigDoorsResourcePack-Format88.zip?rlkey=7m95e23vxtwqcwkw2atjuivs0&st=9k4wr5gg&dl=1",
-        "57789486b18b0d79de1e0f1ad68047580068ffb5",
-        Semver.of(26, 2, 0),
-        Semver.of(26, 2, 1)
-    ),
-
     FORMAT_88_PLUS(
-        "https://www.dropbox.com/scl/fi/nsl9xqz4unlzcher30olt/BigDoorsResourcePack-Format88-plus.zip?rlkey=zzqrw6edctqksfi4pahbrr9yp&st=c6pxt116&dl=1",
-        "b794bd96cd5870adceb06433d1370e4e19f3ddeb",
-        Semver.of(26, 3, 0),
+        "https://www.dropbox.com/scl/fi/g9dib582rdro19wabkcrt/BigDoorsResourcePack-Format88-plus-v2.zip?rlkey=3i566fij5ipry7btg67slhz5s&st=x0d4cvh0&dl=1",
+        "cd25ee444b8626059093b9b4d80f5c114f888bad",
+        Semver.of(26, 2, 0),
         Semver.of(99, 99, 99)
     ),
 

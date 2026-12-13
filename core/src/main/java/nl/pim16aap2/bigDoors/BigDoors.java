@@ -17,6 +17,7 @@ import nl.pim16aap2.bigDoors.NMS.FallingBlockFactoryProvider_V1_21_R6;
 import nl.pim16aap2.bigDoors.NMS.FallingBlockFactoryProvider_V1_21_R7;
 import nl.pim16aap2.bigDoors.NMS.FallingBlockFactoryProvider_V26_2_R1;
 import nl.pim16aap2.bigDoors.NMS.FallingBlockFactoryProvider_V26_3_R1;
+import nl.pim16aap2.bigDoors.NMS.FallingBlockFactoryProvider_V26_4_R1;
 import nl.pim16aap2.bigDoors.NMS.FallingBlockFactoryProvider_V26_R1;
 import nl.pim16aap2.bigDoors.NMS.FallingBlockFactory_V1_11_R1;
 import nl.pim16aap2.bigDoors.NMS.FallingBlockFactory_V1_12_R1;
@@ -938,6 +939,8 @@ public class BigDoors extends JavaPlugin implements Listener
                         return FallingBlockFactoryProvider_V26_2_R1.getFactory();
                     case 3:
                         return FallingBlockFactoryProvider_V26_3_R1.getFactory();
+                    case 4:
+                        return FallingBlockFactoryProvider_V26_4_R1.getFactory();
                 }
                 return null;
             }
